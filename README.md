@@ -62,9 +62,10 @@ It is made for college students, beginners and hobbyists.
 
 ## Privacy
 
-- No backend, no accounts, no tracking.
+- No backend, no accounts, no cookies, no tracking of you.
 - The app never collects your IP address or your results.
 - Progress is saved only in your own browser.
+- The live site counts page visits with [GoatCounter](https://www.goatcounter.com), so we can tell whether anyone uses it. Each count sends only the page name (for example `/mission/3`) and the site you came from. Never your build, prices, results or the contents of a share link. GoatCounter's session and location features are switched off. It sets no cookies, and the count is skipped if your browser sends Do Not Track or Global Privacy Control. Your browser's request still reaches GoatCounter's server, as any web request does. Builds from this repo count nothing unless `VITE_GOATCOUNTER_URL` is set.
 
 ## Run it locally
 

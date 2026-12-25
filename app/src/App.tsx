@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { usePageCounter } from './lib/counter';
 import { useProgress, useReducedMotion } from './lib/progress';
 import { useRoute } from './lib/route';
 import { loadSim } from './lib/sim';
@@ -13,6 +14,7 @@ type Engine = { kind: 'loading' } | { kind: 'ready'; bundle: Bundle } | { kind: 
 export function App() {
   const [engine, setEngine] = useState<Engine>({ kind: 'loading' });
   const route = useRoute();
+  usePageCounter(route);
   const { theme } = useProgress();
   const reduced = useReducedMotion();
 
